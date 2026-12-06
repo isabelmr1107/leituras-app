@@ -15,7 +15,9 @@ export default function LioAdmin(){
  const [busy,setBusy]=useState(false);
  const [loading,setLoading]=useState(true);
  const [denied,setDenied]=useState(false);
- const [dark,setDark]=useState(false);\n const [editing,setEditing]=useState<CatalogBook|null>(null);\n const [editForm,setEditForm]=useState(initial);
+ const [dark,setDark]=useState(false);
+ const [editing,setEditing]=useState<CatalogBook|null>(null);
+ const [editForm,setEditForm]=useState(initial);
  useEffect(()=>{try{setDark(localStorage.getItem("lio-admin-theme")==="dark");}catch{}},[]);
  function switchTheme(){setDark(prev=>{const next=!prev;try{localStorage.setItem("lio-admin-theme",next?"dark":"light");}catch{}return next;});}
  const load=useCallback(async(q="")=>{
