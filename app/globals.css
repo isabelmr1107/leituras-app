@@ -1967,3 +1967,22 @@ html[data-palette="jardim"] .lio-schedule-track>span{
 .collection-covers > .lio-reorder-book > .collection-book:hover,
 .collection-covers > .lio-reorder-book > .collection-book:focus-visible{transform:rotate(0) scale(1.045);translate:0 -9px}
 
+
+
+/* Admin catalog editing — styles scoped only to the admin panel */
+.lio-admin-edit-box{margin:22px 0;padding:20px;border:1px solid #dcd0f1;border-radius:18px;background:#faf7ff}
+.lio-admin-edit-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:15px}
+.lio-admin-edit-heading h3{font-size:20px;margin:0 0 5px;color:#352c4d}
+.lio-admin-edit-heading p{font-size:12px;color:#80798d;margin:0;line-height:1.5}
+.lio-admin-edit-heading .lio-admin-eyebrow{margin-bottom:5px}
+.lio-admin-edit-actions{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin-top:14px}
+.lio-admin-edit-actions .lio-admin-submit{width:auto;margin:0}
+.lio-admin-edit-cancel{border:1px solid #dcd7ea;border-radius:12px;background:#fff;color:#514769;padding:12px 15px;font-weight:700}
+.lio-admin-edit-button{flex-shrink:0;border:1px solid #d9c9f0;border-radius:10px;background:#f5efff;color:#7547b8;padding:8px 10px;font-size:12px;font-weight:800}
+.lio-admin-edit-button:hover{background:#eadfff}
+.lio-admin-dark .lio-admin-edit-box{background:#191729;border-color:#504267}
+.lio-admin-dark .lio-admin-edit-heading h3{color:#f2effd}
+.lio-admin-dark .lio-admin-edit-heading p{color:#bcb4ce}
+.lio-admin-dark .lio-admin-edit-cancel{background:#29263b;color:#f2effd;border-color:#504962}
+.lio-admin-dark .lio-admin-edit-button{background:#38294f;color:#e0c9ff;border-color:#66518b}
+@media(max-width:600px){.lio-admin-edit-box{padding:15px}.lio-admin-edit-button{padding:8px;font-size:11px}.lio-admin-book-list li{flex-wrap:wrap}.lio-admin-book-list li>div{flex:1 1 calc(100% - 60px)}.lio-admin-edit-actions{flex-direction:column-reverse;align-items:stretch}.lio-admin-edit-actions button{width:100%}}
